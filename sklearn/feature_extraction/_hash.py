@@ -206,3 +206,5 @@ class FeatureHasher(TransformerMixin, BaseEstimator):
             tags.input_tags.dict = True
         tags.requires_fit = False
         return tags
+  
+    print("Changes made by Mrchike")
